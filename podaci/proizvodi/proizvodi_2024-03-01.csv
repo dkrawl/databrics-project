@@ -1,0 +1,61 @@
+product_id,name,category,price
+1,Jabuke 1kg,voće i povrće,343.88
+2,Banane 1kg,voće i povrće,445.14
+3,Paradajz 1kg,voće i povrće,845.41
+4,Krompir 2kg,voće i povrće,855.33
+5,Krastavac 1kg,voće i povrće,141.3
+6,Limun 500g,voće i povrće,60.75
+7,Šargarepa 1kg,voće i povrće,440.76
+8,Paprika 1kg,voće i povrće,822.99
+9,Mleko 1l,mlečni proizvodi,740.87
+10,Jogurt 1l,mlečni proizvodi,819.67
+11,Sir za mazanje 200g,mlečni proizvodi,742.87
+12,Kajmak 250g,mlečni proizvodi,196.71
+13,Pavlaka 400g,mlečni proizvodi,882.35
+14,Gauda 300g,mlečni proizvodi,360.64
+15,Kefir 1l,mlečni proizvodi,60.86
+16,Hleb beli,pekara,96.65
+17,Hleb integralni,pekara,84.25
+18,Kifle 6 kom,pekara,548.31
+19,Burek sa sirom,pekara,543.41
+20,Pogačice 300g,pekara,145.47
+21,Tost hleb,pekara,629.99
+22,Kroasan,pekara,194.28
+23,Pileći file 1kg,meso,404.15
+24,Svinjski vrat 1kg,meso,340.45
+25,Mleveno meso 500g,meso,777.8
+26,Kobasice 400g,meso,278.51
+27,Pršuta 100g,meso,871.06
+28,Ćureća prsa 300g,meso,866.52
+29,Pečenica 200g,meso,241.03
+30,"Voda 1,5l",piće,125.42
+31,Sok od pomorandže 1l,piće,647.8
+32,Kafa 200g,piće,181.82
+33,Čaj kamilica,piće,692.6
+34,Mineralna voda 1l,piće,352.54
+35,"Pivo 0,5l",piće,154.12
+36,"Ledeni čaj 1,5l",piće,627.52
+37,"Vino crno 0,75l",piće,758.58
+38,Čokolada 100g,slatkiši,456.46
+39,Keks 200g,slatkiši,155.62
+40,Napolitanke 250g,slatkiši,116.75
+41,Sladoled 1l,slatkiši,292.63
+42,Bombone 100g,slatkiši,768.92
+43,Smoki 150g,slatkiši,229.62
+44,Deterdžent 3kg,kućna hemija,568.04
+45,Omekšivač 2l,kućna hemija,532.44
+46,Sredstvo za sudove 1l,kućna hemija,161.39
+47,Toalet papir 10 kom,kućna hemija,592.47
+48,Kese za smeće,kućna hemija,509.57
+49,Sunđeri 5 kom,kućna hemija,774.67
+50,Sredstvo za staklo,kućna hemija,223.45
+51,Šampon 400ml,kozmetika,350.94
+52,Sapun,kozmetika,189.97
+53,Pasta za zube,kozmetika,502.99
+54,Dezodorans,kozmetika,185.53
+55,Krema za ruke,kozmetika,739.73
+56,Gel za tuširanje,kozmetika,385.37
+57,Četkica za zube,kozmetika,201.77
+58,Maramice 100 kom,kozmetika,862.5
+59,Vlažne maramice,kozmetika,103.97
+60,Brijač,kozmetika,748.57
