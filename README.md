@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Završni projekat: Market Plus, mart 2024.
 
 Market Plus je lanac od deset prodavnica u pet gradova, plus online prodavnica. Svakog dana stižu tri fajla: sve što je tog dana prodato, novi i izmenjeni kupci tog dana i novi proizvodi tog dana.
@@ -255,3 +256,6 @@ E. šta je bilo sporo i šta ste promenili:
 ### Kako predajete
 
 Zip pošaljite predavaču u DM na Slacku najkasnije u ponedeljak, 21. decembra, u 10:00. Pre slanja ga raspakujte na drugo mesto i proverite da su unutra svih 10 fajlova iz spiska.
+=======
+# Databrics Project Pipeline
+>>>>>>> 39a743589987dcec89d9f875b0f6471f743da73c
